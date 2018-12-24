@@ -6,7 +6,7 @@ functional programming is a restriction on how we write programs, but not on wha
 ### Benefit
 - Modularity - effective of pure function -> easy to test, reuse, parallelize and less bug 
 
-Pure Function จะมี 2 คุณสมบัติเรียกว่า Referential transparency และ Substitution model
+Pure Function จะมีคุณสมบัติเรียกว่า Referential transparency
 
 > ### Referential transparency and purity 
 > การเรียก function ด้วย arguments แบบเดิม จะได้ค่ากลับมาเป็นค่าเดิมเสมอ
