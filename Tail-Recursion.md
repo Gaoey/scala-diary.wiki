@@ -1,6 +1,4 @@
-# Tail Recursion
-
-   Recursion is the way to repeating an action. but it potentially allocates space on the stack for each recursive call.
+ Recursion is the way to repeating an action. but it potentially allocates space on the stack for each recursive call.
    In particular, if the function directly returns the result of the recursive call,
    the current stack frame can be reused.
    In other words, instead of calling ourselves recursively and then returning the answer,
@@ -24,7 +22,7 @@
   วิธีการของ Tail Recursion คือแทนที่จะวนเรียกฟังก์ชั่น เพื่อให้ stack เก็บ Memory ก็ให้คืนคำตอบไปแทน
   จึงไม่เกิดการจอง Memory
   
-Example Fibonacci 
+Example 
 ```
 object Fibonacci {
 
