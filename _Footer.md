@@ -1,3 +1,1 @@
-> The Greatest come from Diversity.
-
-> - GaoEy
+> The Greatest come from Diversity. - GaoEy
