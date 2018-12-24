@@ -11,3 +11,4 @@ Functional Data Structure
 Extra
 - Circe - Json API
 - Apply Function
+- Partial Function
