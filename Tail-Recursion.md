@@ -25,7 +25,8 @@
   จึงไม่เกิดการจอง Memory
   
 Example Fibonacci 
-`object Fibonacci {
+```
+object Fibonacci {
 
   def fib(n: Int): Int = {
     @annotation.tailrec
@@ -38,5 +39,6 @@ Example Fibonacci
     loop(n, 0, 1)
   }
 
-}`
+}
+```
 
