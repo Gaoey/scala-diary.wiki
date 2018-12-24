@@ -16,7 +16,7 @@
   
   ------------
   
- ### higher order function คือ การที่เราสามารถโยน function เข้าไปในฟังก์ชันได้, function เป็น argument ได้
+ higher order function คือ การที่เราสามารถโยน function เข้าไปในฟังก์ชันได้, function เป็น argument ได้
 
 ```
 object Sort {
