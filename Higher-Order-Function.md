@@ -1,4 +1,7 @@
-   The first new idea is this:
+   
+ HOF is passing functions to functions
+ 
+The first new idea is this:
 
  > functions are values.
 
